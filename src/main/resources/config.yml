@@ -1,0 +1,102 @@
+tnt-cannon:
+  material: DISPENSER
+  name: "&6TNT Пушка"
+  lore:
+    - "&7Стреляет динамитом"
+    - "&7До 5 блоков в секунду"
+  craft:
+    enabled: false
+tnt-settings:
+  impulse:
+    material: TNT
+    name: "&#FFAA00И&#FEB71Fм&#FDC33Dп&#FCD05Cу&#FDC33Dл&#FEB71Fь&#FFAA00с"
+    lore:
+      - "&7"
+      - "&fВзрывает в радиусе &c4 &fблоков"
+      - "&7"
+    radius: 4
+    obsidian: false # по умолчанию раздел выключен значит тнт не будет взрывать обсидиан
+    liquid: false # будет ли взрываться в воде тнт по умолчанию данный пункт выключен
+    cooldown: 3 # сколько будет гореть перед взрывом
+    limit: -1 # на чанк
+    craft:
+      enabled: true
+      shape:
+        - "ACA"
+        - "BAB"
+        - "ACA"
+      ingredients:
+        A: GUNPOWDER
+        B: TNT
+        C: SAND
+
+  cataclysm:
+    material: TNT
+    name: "&#FFAA00К&#FEB417а&#FEBD2Eт&#FDC745а&#FCD05Cк&#FDC745л&#FEBD2Eи&#FEB417з&#FFAA00м"
+    lore:
+      - "&7"
+      - "&fВзрывает в радиусе &c10 &fблоков"
+      - "&7"
+    radius: 10
+    obsidian: false
+    liquid: false
+    cooldown: 5
+    limit: -1
+    craft:
+      enabled: true
+      shape:
+        - "ACA"
+        - "BAB"
+        - "ACA"
+      ingredients:
+        A: GUNPOWDER
+        B: CUSTOM-impulse
+        C: SAND
+
+  rift:
+    material: TNT
+    name: "&#FFAA00Р&#FEB71Fа&#FDC33Dз&#FCD05Cл&#FEBD2Eо&#FFAA00м"
+    lore:
+      - "&7"
+      - "&fВзрывает в радиусе &c3 &fблоков"
+      - "&fУничтожает &eобсидиан"
+      - "&7"
+    radius: 2
+    obsidian: true
+    liquid: false
+    cooldown: 3
+    limit: 2
+    craft:
+      enabled: true
+      shape:
+        - "ACA"
+        - "BAB"
+        - "ACA"
+      ingredients:
+        A: GUNPOWDER
+        B: CUSTOM-cataclysm
+        C: SAND
+
+  storm:
+    material: TNT
+    name: "&#FFAA00Ш&#FEBD2Eт&#FCD05Cо&#FEBD2Eр&#FFAA00м"
+    lore:
+      - "&7"
+      - "&fВзрывает в радиусе &c3 &fблоков"
+      - "&fОсушает &eводу"
+      - "&7"
+    radius: 3
+    obsidian: false
+    liquid: true
+    cooldown: 3
+    limit: 4
+    craft:
+      enabled: true
+      shape:
+        - "ACA"
+        - "BAB"
+        - "ACA"
+      ingredients:
+        A: GUNPOWDER
+        B: CUSTOM-rift
+        C: SAND

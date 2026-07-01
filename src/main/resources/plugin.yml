@@ -1,0 +1,6 @@
+name: CordeTNT
+version: '1.0'
+main: org.corderun.cordeTNT.CordeTNT
+api-version: '1.21'
+commands:
+  cordetnt: {}

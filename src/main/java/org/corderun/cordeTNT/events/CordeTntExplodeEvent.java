@@ -14,7 +14,7 @@ public class CordeTntExplodeEvent extends Event {
     private final Location center;
     private final int radius;
     private final List<Block> blockList;
-    public final boolean breakObsidian;
+    private final boolean breakObsidian;
 
     public CordeTntExplodeEvent(String type, Location center, int radius, List<Block> blockList, boolean breakObsidian) {
         this.type = type;

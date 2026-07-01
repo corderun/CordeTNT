@@ -318,7 +318,7 @@ public class EventListener implements Listener {
             block.setType(Material.AIR);
         }
 
-        plugin.getServer().getPluginManager().callEvent(new CordeTntExplodeEvent(id, center, radius, blocks));
+        plugin.getServer().getPluginManager().callEvent(new CordeTntExplodeEvent(id, center, radius, blocks, breakObsidian));
     }
 
     private boolean isWaterlogged(Block block) {
